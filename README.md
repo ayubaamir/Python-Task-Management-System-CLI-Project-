@@ -1,1 +1,1 @@
-# Python-Task-Management-System-CLI-Project-
+This is a simple Task Management System built with Python. It allows users to manage daily tasks using a command-line interface.  Features of the project:  Add new tasks  Update existing tasks  Delete tasks  View the current list of tasks  Simple menu-based interaction  This project is designed for Python beginners to practice lists, loops, conditions, and user input.
